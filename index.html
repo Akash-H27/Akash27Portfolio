@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Akash H – Electronics and Communication Engineer</title>
+<meta name="claude:search" content="Minimalist personal portfolio of Akash H, an electronics and communication engineering graduate working with embedded systems, Python and networking. Off-white and deep navy design with a faint circuit-trace background, glass navigation, project cards with abstract previews, and a quiet contact section.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F5F6F8; --bg2:#EBEEF3; --card:rgba(255,255,255,.72); --text:#1E2430; --muted:#5F6B7C;
+  --navy:#0F1B33; --accent:#3E7F6B; --blue:#3A63E8; --line:rgba(30,36,48,.1);
+  --shadow:0 1px 2px rgba(15,27,51,.05),0 12px 32px -12px rgba(15,27,51,.14);
+  --nav:rgba(245,246,248,.78); --trace:rgba(15,27,51,.16); --gridc:rgba(15,27,51,.045);
+  --font:'Manrope','Segoe UI',Helvetica,Arial,sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0B1220; --bg2:#0F1829; --card:rgba(255,255,255,.045); --text:#E7EBF2; --muted:#9AA6B8;
+    --navy:#070D18; --accent:#6FB89F; --blue:#7C9BFF; --line:rgba(255,255,255,.09);
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 14px 34px -14px rgba(0,0,0,.6);
+    --nav:rgba(11,18,32,.75); --trace:rgba(140,170,255,.22); --gridc:rgba(255,255,255,.035); color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0B1220; --bg2:#0F1829; --card:rgba(255,255,255,.045); --text:#E7EBF2; --muted:#9AA6B8;
+  --navy:#070D18; --accent:#6FB89F; --blue:#7C9BFF; --line:rgba(255,255,255,.09);
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 14px 34px -14px rgba(0,0,0,.6);
+  --nav:rgba(11,18,32,.75); --trace:rgba(140,170,255,.22); --gridc:rgba(255,255,255,.035); color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:90px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.7 var(--font);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--nav);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+h1,h2,h3,p{margin:0}
+
+/* background */
+.bg{position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(700px 480px at 85% -5%,rgba(58,99,232,.13),transparent 70%),
+    radial-gradient(600px 460px at 0% 35%,rgba(62,127,107,.11),transparent 70%),
+    linear-gradient(var(--bg),var(--bg2))}
+.bg::after{content:"";position:absolute;inset:0;
+  background-image:linear-gradient(var(--gridc) 1px,transparent 1px),linear-gradient(90deg,var(--gridc) 1px,transparent 1px);
+  background-size:48px 48px;
+  -webkit-mask-image:radial-gradient(ellipse at 70% 20%,#000,transparent 75%);mask-image:radial-gradient(ellipse at 70% 20%,#000,transparent 75%)}
+.circuit{position:absolute;right:-60px;top:40px;width:min(640px,90vw);color:var(--trace);
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 40%);mask-image:linear-gradient(90deg,transparent,#000 40%)}
+
+.wrap{max-width:1040px;margin:0 auto;padding:0 28px}
+
+/* nav */
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:var(--nav);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:20px}
+.logo{font-weight:800;letter-spacing:-.02em;text-decoration:none}
+.logo span{color:var(--accent)}
+nav{display:flex;gap:26px;overflow-x:auto;scrollbar-width:none}
+nav a{font-size:.9rem;font-weight:500;color:var(--muted);text-decoration:none;white-space:nowrap;position:relative;padding:4px 0;transition:color .25s}
+nav a::after{content:"";position:absolute;left:0;bottom:0;height:1.5px;width:100%;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
+nav a:hover{color:var(--text)}nav a:hover::after{transform:scaleX(1)}
+
+/* hero */
+.hero{padding:110px 0 90px;max-width:760px}
+.hero .tag{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border:1px solid var(--line);border-radius:99px;background:var(--card);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-size:.84rem;color:var(--muted);margin-bottom:28px}
+.hero .tag i{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(62,127,107,.18)}
+.hero h1{font-size:clamp(3rem,9vw,5.6rem);line-height:1;font-weight:800;letter-spacing:-.045em}
+.hero h2{font-size:clamp(1.1rem,2.6vw,1.45rem);font-weight:500;color:var(--muted);margin:20px 0 22px;letter-spacing:-.01em}
+.hero p.lead{max-width:56ch;color:var(--muted);margin-bottom:34px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{padding:12px 22px;border-radius:99px;font-weight:600;font-size:.93rem;text-decoration:none;border:1px solid var(--line);background:var(--card);transition:transform .25s,box-shadow .25s,background .25s}
+.btn.solid{background:var(--navy);color:#F5F6F8;border-color:var(--navy)}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+:root[data-theme="dark"] .btn.solid{background:#E7EBF2;color:#0B1220;border-color:#E7EBF2}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn.solid{background:#E7EBF2;color:#0B1220;border-color:#E7EBF2}}
+
+/* sections */
+section{padding:84px 0 0}
+.head{display:flex;align-items:baseline;gap:18px;margin-bottom:34px}
+.head h2{font-size:clamp(1.7rem,4vw,2.3rem);font-weight:700;letter-spacing:-.03em}
+.head::after{content:"";flex:1;height:1px;background:var(--line);transform:translateY(-6px)}
+.glass{background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+
+.skills{display:grid;grid-template-columns:repeat(3,1fr);padding:10px}
+.sk{padding:22px 24px}
+.sk h3{font-size:.95rem;font-weight:700;margin-bottom:8px}
+.sk p{color:var(--muted);font-size:.93rem;line-height:1.65}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.proj{overflow:hidden;display:flex;flex-direction:column;transition:transform .35s ease,box-shadow .35s ease}
+.proj:hover{transform:translateY(-4px);box-shadow:0 2px 4px rgba(15,27,51,.06),0 22px 44px -16px rgba(15,27,51,.26)}
+.prev{aspect-ratio:2/1;background:linear-gradient(135deg,rgba(58,99,232,.1),rgba(62,127,107,.12));border-bottom:1px solid var(--line);color:var(--blue)}
+.prev svg{width:100%;height:100%;display:block}
+.pb{padding:22px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.pb h3{font-size:1.1rem;line-height:1.3;letter-spacing:-.015em}
+.date{font-size:.82rem;color:var(--accent);font-weight:600}
+.pb ul{margin:0;padding-left:1.05rem;color:var(--muted);font-size:.92rem}
+.pb li{margin:3px 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+.chips span{font-size:.76rem;font-weight:600;padding:3px 10px;border-radius:99px;background:rgba(58,99,232,.09);color:var(--blue)}
+
+.rows{display:grid;gap:0}
+.row{display:grid;grid-template-columns:200px 1fr;gap:10px 40px;padding:28px 0;border-top:1px solid var(--line)}
+.row:first-child{border-top:0;padding-top:0}
+.row .when{font-size:.9rem;color:var(--muted);font-weight:500}
+.row h3{font-size:1.08rem;letter-spacing:-.01em}
+.row .sub{color:var(--accent);font-size:.92rem;font-weight:600;margin:2px 0 8px}
+.row ul{margin:0;padding-left:1.05rem;color:var(--muted);font-size:.95rem}
+.row li{margin:3px 0}
+.row p.d{color:var(--muted);font-size:.95rem}
+
+.contact{background:var(--navy);color:#E7EBF2;border-radius:28px;padding:56px;position:relative;overflow:hidden;margin-top:6px}
+.contact::before{content:"";position:absolute;right:-80px;top:-80px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(58,99,232,.35),transparent 70%)}
+.contact h2{font-size:clamp(1.8rem,4.5vw,2.7rem);letter-spacing:-.035em;font-weight:700;max-width:16ch;position:relative}
+.contact p{color:#9AA6B8;margin:14px 0 30px;max-width:48ch;position:relative}
+.clinks{display:flex;flex-wrap:wrap;gap:12px;position:relative}
+.clinks a{padding:11px 20px;border-radius:99px;border:1px solid rgba(255,255,255,.2);text-decoration:none;font-weight:600;font-size:.92rem;transition:background .25s,color .25s}
+.clinks a:hover{background:#E7EBF2;color:#0F1B33}
+footer{padding:44px 0 56px;color:var(--muted);font-size:.86rem}
+
+.rv{opacity:0;transform:translateY(14px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+.hero>*{animation:up .9s ease both}
+.hero>*:nth-child(2){animation-delay:.08s}.hero>*:nth-child(3){animation-delay:.16s}.hero>*:nth-child(4){animation-delay:.24s}.hero>*:nth-child(5){animation-delay:.32s}
+@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+
+@media (max-width:860px){
+  .skills,.cards{grid-template-columns:1fr}
+  .row{grid-template-columns:1fr}
+  .contact{padding:36px 26px;border-radius:22px}
+  .hero{padding:70px 0 56px}
+  section{padding-top:64px}
+  nav{gap:18px}
+  .logo{display:none}
+  header.top .wrap{justify-content:flex-start}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none;transition:none}
+  .hero>*{animation:none}
+  .proj,.btn{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <svg class="circuit" viewBox="0 0 640 520" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M640 60H470L430 100H300L260 140H120"/><path d="M640 130H520L490 160V250H380L340 290H200"/>
+    <path d="M640 210H590L560 240V330H430L400 360H250L220 390H90"/><path d="M640 300H610V420H500L470 450H330"/>
+    <path d="M640 380H580L550 410V500H420"/><path d="M360 40V100M410 40V100"/>
+    <circle cx="120" cy="140" r="4"/><circle cx="200" cy="290" r="4"/><circle cx="90" cy="390" r="4"/><circle cx="330" cy="450" r="4"/><circle cx="420" cy="500" r="4"/>
+    <rect x="300" y="190" width="70" height="70" rx="4"/><rect x="316" y="206" width="38" height="38" rx="2"/>
+  </svg>
+</div>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top">Akash<span>.</span>H</a>
+  <nav>
+    <a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  </nav>
+</div></header>
+
+<main class="wrap" id="top">
+
+<div class="hero">
+  <span class="tag"><i></i>B.E. Electronics and Communication, 2026</span>
+  <h1>Akash H</h1>
+  <h2>Electronics and communication engineer</h2>
+  <p class="lead">I work with embedded systems, C and Python, and I’m building toward system testing, validation and networking. I like understanding how things work, then checking that they keep working.</p>
+  <div class="btns">
+    <a class="btn solid" href="#projects">View projects</a>
+    <a class="btn" href="#contact">Get in touch</a>
+  </div>
+</div>
+
+<section id="skills">
+  <div class="head rv"><h2>Skills</h2></div>
+  <div class="glass skills rv">
+    <div class="sk"><h3>Programming</h3><p>C, Embedded C, Python (basic)</p></div>
+    <div class="sk"><h3>Embedded systems</h3><p>Microcontrollers, GPIO, UART, SPI, I2C</p></div>
+    <div class="sk"><h3>Networking</h3><p>TCP/IP, Ethernet, IPv4, DNS, DHCP, IP addressing</p></div>
+    <div class="sk"><h3>Testing and debugging</h3><p>Test case fundamentals, connectivity testing, basic troubleshooting</p></div>
+    <div class="sk"><h3>Systems and tools</h3><p>Linux (Ubuntu), Windows, VS Code, Git, GitHub, Arduino IDE, Linux terminal</p></div>
+    <div class="sk"><h3>Learning next</h3><p>Packet analysis, Python test automation, bug reporting, OTN and DWDM</p></div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="head rv"><h2>Projects</h2></div>
+  <div class="cards">
+    <article class="glass proj rv">
+      <div class="prev"><svg viewBox="0 0 400 200" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <path d="M200 60L100 130M200 60L300 130M200 60V150M100 130H300" opacity=".4"/>
+        <circle cx="200" cy="60" r="14" fill="currentColor" fill-opacity=".18"/><circle cx="100" cy="130" r="9"/><circle cx="300" cy="130" r="9"/><circle cx="200" cy="150" r="9"/>
+        <circle cx="200" cy="60" r="30" opacity=".25"/>
+      </svg></div>
+      <div class="pb">
+        <span class="date">Jan 2026 · 1st prize at department exhibition</span>
+        <h3>Swarm Robotics Solution for Smart Farming</h3>
+        <ul><li>Master-slave robotic swarm for automated tilling, sowing and watering.</li><li>Weather-based information supports task assignment between robots.</li></ul>
+        <div class="chips"><span>Arduino</span><span>Embedded C</span><span>RF</span></div>
+      </div>
+    </article>
+    <article class="glass proj rv">
+      <div class="prev"><svg viewBox="0 0 400 200" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <rect x="80" y="100" width="110" height="46" rx="10"/><circle cx="102" cy="154" r="9"/><circle cx="168" cy="154" r="9"/>
+        <rect x="92" y="110" width="40" height="22" rx="4" fill="currentColor" fill-opacity=".25" stroke="none"/>
+        <path d="M190 118C225 100 250 104 276 122" stroke-dasharray="4 5" opacity=".6"/><path d="M318 152C294 140 298 112 316 94C318 112 338 118 338 136C338 146 330 152 318 152Z" fill="currentColor" fill-opacity=".25"/>
+      </svg></div>
+      <div class="pb">
+        <span class="date">Jul 2023</span>
+        <h3>Fire Fighting Robot</h3>
+        <ul><li>Designed and built an autonomous robot that detects and extinguishes small fires using flame sensors, IR sensors, DC motors with a motor driver, and a water-pump actuation mechanism.</li></ul>
+        <div class="chips"><span>Arduino</span><span>C</span><span>Flame sensor</span><span>Water pump</span></div>
+      </div>
+    </article>
+    <article class="glass proj rv">
+      <div class="prev"><svg viewBox="0 0 400 200" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <path d="M60 140H120L150 100H220L250 60H340" opacity=".5"/><path d="M40 100H100M300 150H360" opacity=".3"/>
+        <circle cx="60" cy="140" r="7"/><circle cx="220" cy="100" r="7"/><circle cx="340" cy="60" r="7" fill="currentColor" fill-opacity=".25"/>
+        <path d="M60 170C120 170 160 170 200 170" stroke-dasharray="2 6" opacity=".4"/>
+      </svg></div>
+      <div class="pb">
+        <span class="date">In progress</span>
+        <h3>Python-Based Network Connectivity and Monitoring Tool</h3>
+        <ul><li>Monitors network connectivity and device availability.</li><li>Response-time checks and status monitoring using network utilities.</li><li>Records results for basic analysis.</li></ul>
+        <div class="chips"><span>Python</span><span>Linux</span><span>Networking</span></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="head rv"><h2>Experience</h2></div>
+  <div class="rows rv">
+    <div class="row">
+      <div class="when">Feb 2026 – May 2026<br>Hubballi, India</div>
+      <div><h3>Internship Trainee, Electric Vehicle Systems</h3><p class="sub">Vision Astraa EV Academy</p>
+        <ul><li>Studied battery management systems, motor control units, CAN bus and regenerative braking.</li><li>Explored GPS accuracy, state-of-charge tracking and charging station mapping.</li><li>Gained exposure to Embedded C, UART, SPI, motor drivers and CAN bus.</li></ul></div>
+    </div>
+    <div class="row">
+      <div class="when">2025 – 2026<br>Hubballi, India</div>
+      <div><h3>Vice President, Electronics and Communication Organisation</h3><p class="sub">AGM Rural College of Engineering and Technology</p>
+        <ul><li>Helped organise technical workshops, seminars and project exhibitions with faculty, and supported juniors with their projects.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="head rv"><h2>Education and recognition</h2></div>
+  <div class="rows rv">
+    <div class="row"><div class="when">2022 – 2026</div><div><h3>B.E. Electronics and Communication Engineering</h3><p class="sub">AGM Rural College of Engineering and Technology (VTU)</p><p class="d">CGPA 7.04</p></div></div>
+    <div class="row"><div class="when">2021 – 2022</div><div><h3>Pre-University</h3><p class="sub">Sri Venkateshwara PU College, Gangavathi</p><p class="d">67.3%</p></div></div>
+    <div class="row"><div class="when">2019 – 2020</div><div><h3>SSLC</h3><p class="sub">Aaron Mirajkar High School, Gangavathi</p><p class="d">70.88%</p></div></div>
+    <div class="row"><div class="when">2026</div><div><h3>1st prize, Department Project Exhibition</h3><p class="d">For the Swarm Robotics Smart Farming project, recognised for innovation and practical implementation.</p></div></div>
+    <div class="row"><div class="when">2025</div><div><h3>Ideathon participant, Srishti 2025</h3><p class="d">Represented the college at Acharya Institute of Technology, Bengaluru, pitching a business solution.</p></div></div>
+    <div class="row"><div class="when">Nov 2025</div><div><h3>Cadence EDA Tools Workshop</h3><p class="d">Schematic capture and simulation, by ekLakshya Innovation Labs Pvt. Ltd.</p></div></div>
+    <div class="row"><div class="when">May 2026</div><div><h3>Internship Completion Certificate</h3><p class="d">Vision Astraa EV Academy: three months covering BMS, motor control, CAN bus and EV powertrain technologies.</p></div></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact rv">
+    <h2>Let’s talk about your next test or build.</h2>
+    <p>I’m open to entry-level roles in system testing, validation and networking.</p>
+    <div class="clinks">
+      <a href="mailto:akashh2778@gmail.com">akashh2778@gmail.com</a>
+      <a href="tel:+91-7892457347">+91-7892457347</a>
+      <a href="https://www.linkedin.com/in/akash-h-6b9399370" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/Akash-H27" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer><div class="wrap">© 2026 Akash H</div></footer>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){for(var i=0;i<els.length;i++)els[i].classList.add('in');return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+  els.forEach(function(el){io.observe(el);});
+})();
+</script>
+</body>
+</html>
